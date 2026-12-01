@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>HTML для старту · INTITA</title>
+</head>
+<body>
+
+  <header id="top">
+    <p><strong>INTITA</strong></p>
+    <nav>
+      <ul>
+        <li><a href="#about">Про курс</a></li>
+        <li><a href="#program">Програма</a></li>
+        <li><a href="#forwho">Для кого</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>HTML для старту</h1>
+    <p>
+      Це <strong>перший крок у веб-розробці</strong> від школи INTITA для тих, хто ще
+      ніколи не писав розмітку. Ви зберете власну сторінку з нуля й зрозумієте,
+      <em>навіщо</em> потрібен кожен тег.
+    </p>
+
+    <!-- Бонус: картинка-посилання, обкладинка веде на секцію «Про курс» -->
+    <a href="#about">
+      <img
+        src="https://placehold.co/960x400?text=HTML+for+Start+%7C+INTITA"
+        alt="Обкладинка курсу «HTML для старту»: назва курсу та логотип школи INTITA"
+        width="960"
+        height="400">
+    </a>
+
+    <section id="about">
+      <h2>Про курс</h2>
+      <p>
+        Курс розрахований на новачків: жодних попередніх знань не потрібно, лише
+        комп’ютер, браузер і текстовий редактор. Ми йдемо від простого до складного
+        й одразу перевіряємо результат у браузері.
+      </p>
+      <p>
+        Наприкінці у вас буде готова сторінка, яку не соромно показати друзям
+        або додати до портфоліо.
+      </p>
+      <ul>
+        <li>Коротка теорія й одразу практика на кожному уроці.</li>
+        <li>Фокус на семантиці: ви пишете розмітку, яка має сенс.</li>
+        <li>Готова сторінка в кінці курсу, яку можна опублікувати на GitHub Pages.</li>
+      </ul>
+
+      <!-- Бонус: figure + figcaption -->
+      <figure>
+        <img
+          src="https://placehold.co/600x300?text=Page+Structure"
+          alt="Схема структури сторінки: header, main, footer"
+          width="600"
+          height="300">
+        <figcaption>Рис. 1. Базова структура сторінки, яку ми збудуємо на курсі.</figcaption>
+      </figure>
+    </section>
+
+    <section id="program">
+      <h2>Програма</h2>
+      <ol>
+        <li>
+          Документ
+          <!-- Бонус: вкладений список -->
+          <ul>
+            <li>створимо файл index.html;</li>
+            <li>розберемо DOCTYPE, html, head і body.</li>
+          </ul>
+        </li>
+        <li>Текст: заголовки, абзаци, strong та em.</li>
+        <li>Посилання: зовнішні, якорі та картинки-посилання.</li>
+        <li>Семантика: header, nav, main, section, article, aside, footer.</li>
+      </ol>
+    </section>
+
+    <section id="audience">
+      <h2>Для кого</h2>
+      <p>
+        Курс підійде школярам і студентам, а також усім, хто хоче змінити сферу
+        діяльності й спробувати себе в IT.
+      </p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакти</h2>
+
+      <article>
+        <h3>Олександр</h3>
+        <p>
+          Студент-програміст, навчаюсь на спеціальності «Комп’ютерні науки»,
+          пишу код на Python і веду цей курс як практичну роботу. Люблю пояснювати
+          складне простими словами.
+        </p>
+        <p>
+          Корисне для самостійного вивчення:
+          <a href="https://developer.mozilla.org/uk/docs/Web/HTML"
+             target="_blank"
+             rel="noopener noreferrer">документація HTML на MDN</a>.
+        </p>
+      </article>
+
+      <aside>
+        <p><strong>Tip:</strong> спочатку сенс тегів, потім стилі.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 INTITA</p>
+    <p><a href="#top">Нагору</a></p>
+  </footer>
+
+</body>
+</html>
